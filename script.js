@@ -31,3 +31,9 @@ function sine(){
     var resultBox = document.querySelector(".result").value
     document.querySelector(".result").value =Math.sin(resultBox)
 }
+
+function percent(){
+    var resultBox = document.querySelector(".result").value
+    document.querySelector(".result").value;
+    document.querySelector(".result").value = resultBox/100
+}
